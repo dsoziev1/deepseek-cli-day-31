@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# generated RAG index + embedding cache (rebuilt by ingest.py)
+index/
+cache/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
